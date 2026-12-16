@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/work/static/css/main.b581dab0.css",
-    "main.js": "/work/static/js/main.2941e1ab.js",
-    "static/js/453.8567447a.chunk.js": "/work/static/js/453.8567447a.chunk.js",
-    "index.html": "/work/index.html",
-    "main.b581dab0.css.map": "/work/static/css/main.b581dab0.css.map",
-    "main.2941e1ab.js.map": "/work/static/js/main.2941e1ab.js.map",
-    "453.8567447a.chunk.js.map": "/work/static/js/453.8567447a.chunk.js.map"
+    "main.css": "/work/build/static/css/main.bcca7311.css",
+    "main.js": "/work/build/static/js/main.a1b4294b.js",
+    "static/js/453.8567447a.chunk.js": "/work/build/static/js/453.8567447a.chunk.js",
+    "index.html": "/work/build/index.html",
+    "main.bcca7311.css.map": "/work/build/static/css/main.bcca7311.css.map",
+    "main.a1b4294b.js.map": "/work/build/static/js/main.a1b4294b.js.map",
+    "453.8567447a.chunk.js.map": "/work/build/static/js/453.8567447a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b581dab0.css",
-    "static/js/main.2941e1ab.js"
+    "static/css/main.bcca7311.css",
+    "static/js/main.a1b4294b.js"
   ]
 }
